@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Economy — The Future of Value Creation</title>
+  <meta name="description" content="Explore the global data economy — how data is created, exchanged, and monetized across industries. Insights, ecosystem mapping, and resources.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+</head>
+<body>
+  <div class="grid-bg"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="36" height="36" rx="8" fill="url(#logo-grad)"/>
+          <path d="M10 18C10 13.58 13.58 10 18 10C22.42 10 26 13.58 26 18C26 22.42 22.42 26 18 26" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="18" cy="18" r="3" fill="white"/>
+          <path d="M18 26C13.58 26 10 22.42 10 18" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+          <defs><linearGradient id="logo-grad" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+        </svg>
+        DataEconomy<span>.cloud</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          Home
+        </a></li>
+        <li><a href="ecosystem.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          Ecosystem
+        </a></li>
+        <li><a href="insights.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          Insights
+        </a></li>
+        <li><a href="resources.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          Resources
+        </a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-orb hero-orb--blue"></div>
+    <div class="hero-orb hero-orb--cyan"></div>
+    <div class="hero-orb hero-orb--violet"></div>
+
+    <div class="container">
+      <div class="hero-content fade-in">
+        <div class="section-label">The Next Frontier of Value</div>
+        <h1>Data is the World's Most Valuable <span class="text-gradient">Resource</span></h1>
+        <p>The data economy represents a fundamental shift in how value is created, exchanged, and captured. From raw bytes to refined insights — explore the infrastructure, markets, and forces shaping a multi-trillion dollar ecosystem.</p>
+        <div class="hero-actions">
+          <a href="ecosystem.html" class="btn btn-primary">
+            Explore the Ecosystem
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="insights.html" class="btn btn-secondary">View Market Insights</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Network Graphic -->
+    <div class="hero-graphic" aria-hidden="true">
+      <svg viewBox="0 0 560 560" fill="none" xmlns="http://www.w3.org/2000/svg" class="constellation-svg">
+        <!-- Outer ring -->
+        <circle cx="280" cy="280" r="240" stroke="rgba(59,130,246,0.1)" stroke-width="1" stroke-dasharray="8 8" style="animation: spin-slow 60s linear infinite; transform-origin: center;"/>
+        <circle cx="280" cy="280" r="180" stroke="rgba(6,182,212,0.08)" stroke-width="1" stroke-dasharray="4 6" style="animation: spin-reverse 45s linear infinite; transform-origin: center;"/>
+        <circle cx="280" cy="280" r="120" stroke="rgba(139,92,246,0.08)" stroke-width="1"/>
+
+        <!-- Connection lines -->
+        <line x1="280" y1="280" x2="460" y2="180" stroke="url(#line-grad)" stroke-width="1" opacity="0.4"/>
+        <line x1="280" y1="280" x2="140" y2="140" stroke="url(#line-grad)" stroke-width="1" opacity="0.3"/>
+        <line x1="280" y1="280" x2="400" y2="420" stroke="url(#line-grad)" stroke-width="1" opacity="0.35"/>
+        <line x1="280" y1="280" x2="120" y2="360" stroke="url(#line-grad)" stroke-width="1" opacity="0.25"/>
+        <line x1="280" y1="280" x2="340" y2="80" stroke="url(#line-grad)" stroke-width="1" opacity="0.3"/>
+        <line x1="280" y1="280" x2="480" y2="320" stroke="url(#line-grad)" stroke-width="1" opacity="0.3"/>
+        <line x1="460" y1="180" x2="340" y2="80" stroke="rgba(59,130,246,0.15)" stroke-width="1"/>
+        <line x1="140" y1="140" x2="120" y2="360" stroke="rgba(6,182,212,0.1)" stroke-width="1"/>
+        <line x1="400" y1="420" x2="480" y2="320" stroke="rgba(139,92,246,0.12)" stroke-width="1"/>
+
+        <!-- Central node -->
+        <circle cx="280" cy="280" r="24" fill="url(#node-center)" opacity="0.9"/>
+        <circle cx="280" cy="280" r="32" stroke="rgba(59,130,246,0.3)" stroke-width="1.5" fill="none">
+          <animate attributeName="r" values="32;38;32" dur="3s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.6;0.2;0.6" dur="3s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Outer nodes -->
+        <circle cx="460" cy="180" r="14" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.4)" stroke-width="1.5"/>
+        <circle cx="460" cy="180" r="5" fill="#3b82f6"/>
+        
+        <circle cx="140" cy="140" r="12" fill="rgba(6,182,212,0.15)" stroke="rgba(6,182,212,0.4)" stroke-width="1.5"/>
+        <circle cx="140" cy="140" r="4" fill="#06b6d4"/>
+
+        <circle cx="400" cy="420" r="16" fill="rgba(139,92,246,0.15)" stroke="rgba(139,92,246,0.4)" stroke-width="1.5"/>
+        <circle cx="400" cy="420" r="5" fill="#8b5cf6"/>
+
+        <circle cx="120" cy="360" r="10" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.4)" stroke-width="1.5"/>
+        <circle cx="120" cy="360" r="4" fill="#10b981"/>
+
+        <circle cx="340" cy="80" r="11" fill="rgba(245,158,11,0.15)" stroke="rgba(245,158,11,0.4)" stroke-width="1.5"/>
+        <circle cx="340" cy="80" r="4" fill="#f59e0b"/>
+
+        <circle cx="480" cy="320" r="13" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.4)" stroke-width="1.5"/>
+        <circle cx="480" cy="320" r="5" fill="#3b82f6"/>
+
+        <!-- Small satellite nodes -->
+        <circle cx="200" cy="450" r="6" fill="rgba(6,182,212,0.2)" stroke="rgba(6,182,212,0.3)" stroke-width="1"/>
+        <circle cx="500" cy="240" r="7" fill="rgba(139,92,246,0.2)" stroke="rgba(139,92,246,0.3)" stroke-width="1"/>
+        <circle cx="80" cy="240" r="5" fill="rgba(245,158,11,0.2)" stroke="rgba(245,158,11,0.3)" stroke-width="1"/>
+        <circle cx="380" cy="500" r="6" fill="rgba(16,185,129,0.2)" stroke="rgba(16,185,129,0.3)" stroke-width="1"/>
+
+        <!-- Data particles along connections -->
+        <circle r="2.5" fill="#3b82f6" opacity="0.8">
+          <animateMotion dur="4s" repeatCount="indefinite" path="M280,280 L460,180"/>
+        </circle>
+        <circle r="2" fill="#06b6d4" opacity="0.7">
+          <animateMotion dur="5s" repeatCount="indefinite" path="M280,280 L140,140"/>
+        </circle>
+        <circle r="2.5" fill="#8b5cf6" opacity="0.8">
+          <animateMotion dur="3.5s" repeatCount="indefinite" path="M280,280 L400,420"/>
+        </circle>
+        <circle r="2" fill="#10b981" opacity="0.7">
+          <animateMotion dur="6s" repeatCount="indefinite" path="M280,280 L120,360"/>
+        </circle>
+
+        <defs>
+          <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.6"/>
+            <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.2"/>
+          </linearGradient>
+          <radialGradient id="node-center">
+            <stop offset="0%" stop-color="#60a5fa"/>
+            <stop offset="100%" stop-color="#3b82f6"/>
+          </radialGradient>
+        </defs>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Stats Bar -->
+  <section style="padding: 0 0 80px;">
+    <div class="container">
+      <div class="stats-bar fade-in">
+        <div class="stat">
+          <div class="stat-value" data-target="274">$274B</div>
+          <div class="stat-label">Global Data Market (2025)</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">181 ZB</div>
+          <div class="stat-label">Data Created Annually</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">32.9%</div>
+          <div class="stat-label">YoY Market Growth</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">5.4B+</div>
+          <div class="stat-label">Connected Data Users</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What is the Data Economy -->
+  <section>
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">Understanding the Landscape</div>
+        <h2>What is the <span class="text-gradient">Data Economy</span>?</h2>
+        <p>The data economy encompasses all activities where data is generated, collected, processed, and exchanged to create economic value. It transcends industries and borders, forming the backbone of modern commerce.</p>
+      </div>
+      <div class="card-grid card-grid--3">
+        <div class="card fade-in fade-in-delay-1">
+          <div class="card-icon card-icon--blue">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </div>
+          <h3>Data Generation</h3>
+          <p>Every digital interaction creates data — from IoT sensors and social media to financial transactions and satellite imagery. Over 2.5 quintillion bytes are produced daily.</p>
+        </div>
+        <div class="card fade-in fade-in-delay-2">
+          <div class="card-icon card-icon--cyan">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>Data Exchange</h3>
+          <p>Data marketplaces and exchanges enable buyers and sellers to transact on structured datasets. APIs, data brokers, and decentralized protocols power this flow.</p>
+        </div>
+        <div class="card fade-in fade-in-delay-3">
+          <div class="card-icon card-icon--emerald">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          </div>
+          <h3>Value Creation</h3>
+          <p>Raw data transforms into insights through analytics, machine learning, and AI. Organizations that harness data effectively gain decisive competitive advantages.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Pillars -->
+  <section style="background: var(--color-bg-secondary);">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">Core Infrastructure</div>
+        <h2>Pillars of the <span class="text-gradient">Data Economy</span></h2>
+        <p>Four foundational layers support the entire data economy, from collection to monetization.</p>
+      </div>
+
+      <div class="card-grid card-grid--4">
+        <div class="card fade-in fade-in-delay-1" style="text-align:center;">
+          <div class="card-icon card-icon--blue" style="margin: 0 auto 20px;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h4>Infrastructure</h4>
+          <p style="font-size:0.875rem;">Cloud platforms, data lakes, and edge computing networks that store and process vast data volumes.</p>
+        </div>
+        <div class="card fade-in fade-in-delay-2" style="text-align:center;">
+          <div class="card-icon card-icon--cyan" style="margin: 0 auto 20px;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h4>Governance</h4>
+          <p style="font-size:0.875rem;">Privacy regulations (GDPR, CCPA), data sovereignty laws, and ethical frameworks guiding responsible data use.</p>
+        </div>
+        <div class="card fade-in fade-in-delay-3" style="text-align:center;">
+          <div class="card-icon card-icon--violet" style="margin: 0 auto 20px;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><path d="M11 18H8a2 2 0 0 1-2-2V9"/></svg>
+          </div>
+          <h4>Exchange</h4>
+          <p style="font-size:0.875rem;">Marketplaces, APIs, and data-sharing protocols that enable secure, efficient data transactions at scale.</p>
+        </div>
+        <div class="card fade-in fade-in-delay-4" style="text-align:center;">
+          <div class="card-icon card-icon--emerald" style="margin: 0 auto 20px;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+          </div>
+          <h4>Analytics</h4>
+          <p style="font-size:0.875rem;">AI/ML models, business intelligence tools, and real-time analytics platforms that extract actionable insights.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Data Flow Graphic Section -->
+  <section>
+    <div class="container">
+      <div class="feature-row fade-in">
+        <div class="feature-text">
+          <div class="section-label">How Data Flows</div>
+          <h3>From Raw Data to <span class="text-gradient">Economic Value</span></h3>
+          <p>The value chain of the data economy transforms unstructured information into strategic assets. Every stage — from collection through refinement to monetization — adds exponential value to the raw material of the digital age.</p>
+          <div class="feature-tags">
+            <span class="tag">Collection</span>
+            <span class="tag">Processing</span>
+            <span class="tag">Analytics</span>
+            <span class="tag">Monetization</span>
+            <span class="tag">Governance</span>
+          </div>
+        </div>
+        <div class="feature-visual">
+          <!-- Data Pipeline Graphic -->
+          <svg viewBox="0 0 520 390" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+            <rect width="520" height="390" rx="20" fill="#111827"/>
+            
+            <!-- Flow arrows background -->
+            <path d="M60 195 L460 195" stroke="rgba(59,130,246,0.1)" stroke-width="2" stroke-dasharray="8 4"/>
+            
+            <!-- Stage 1: Collect -->
+            <rect x="30" y="140" width="100" height="110" rx="12" fill="rgba(59,130,246,0.08)" stroke="rgba(59,130,246,0.25)" stroke-width="1"/>
+            <circle cx="80" cy="175" r="18" fill="rgba(59,130,246,0.15)"/>
+            <svg x="68" y="163" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            <text x="80" y="220" text-anchor="middle" fill="#94a3b8" font-size="11" font-weight="600">COLLECT</text>
+            <text x="80" y="238" text-anchor="middle" fill="#64748b" font-size="9">IoT, APIs, Web</text>
+
+            <!-- Arrow 1 -->
+            <path d="M140 195 L165 195" stroke="url(#flow-grad)" stroke-width="2" marker-end="url(#arrowhead)"/>
+            <circle r="3" fill="#3b82f6">
+              <animateMotion dur="2s" repeatCount="indefinite" path="M140,195 L165,195"/>
+            </circle>
+
+            <!-- Stage 2: Process -->
+            <rect x="170" y="140" width="100" height="110" rx="12" fill="rgba(6,182,212,0.08)" stroke="rgba(6,182,212,0.25)" stroke-width="1"/>
+            <circle cx="220" cy="175" r="18" fill="rgba(6,182,212,0.15)"/>
+            <svg x="208" y="163" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            <text x="220" y="220" text-anchor="middle" fill="#94a3b8" font-size="11" font-weight="600">PROCESS</text>
+            <text x="220" y="238" text-anchor="middle" fill="#64748b" font-size="9">Clean, Transform</text>
+
+            <!-- Arrow 2 -->
+            <path d="M280 195 L305 195" stroke="url(#flow-grad)" stroke-width="2" marker-end="url(#arrowhead)"/>
+            <circle r="3" fill="#06b6d4">
+              <animateMotion dur="2.5s" repeatCount="indefinite" path="M280,195 L305,195"/>
+            </circle>
+
+            <!-- Stage 3: Analyze -->
+            <rect x="310" y="140" width="100" height="110" rx="12" fill="rgba(139,92,246,0.08)" stroke="rgba(139,92,246,0.25)" stroke-width="1"/>
+            <circle cx="360" cy="175" r="18" fill="rgba(139,92,246,0.15)"/>
+            <svg x="348" y="163" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            <text x="360" y="220" text-anchor="middle" fill="#94a3b8" font-size="11" font-weight="600">ANALYZE</text>
+            <text x="360" y="238" text-anchor="middle" fill="#64748b" font-size="9">AI/ML, BI Tools</text>
+
+            <!-- Arrow 3 -->
+            <path d="M420 195 L445 195" stroke="url(#flow-grad)" stroke-width="2" marker-end="url(#arrowhead)"/>
+            <circle r="3" fill="#8b5cf6">
+              <animateMotion dur="3s" repeatCount="indefinite" path="M420,195 L445,195"/>
+            </circle>
+
+            <!-- Stage 4: Monetize -->
+            <rect x="450" y="155" width="50" height="80" rx="12" fill="rgba(16,185,129,0.08)" stroke="rgba(16,185,129,0.35)" stroke-width="1.5"/>
+            <text x="475" y="192" text-anchor="middle" fill="#10b981" font-size="20" font-weight="800">$</text>
+            <text x="475" y="225" text-anchor="middle" fill="#94a3b8" font-size="9" font-weight="600">VALUE</text>
+
+            <!-- Governance bar at bottom -->
+            <rect x="30" y="290" width="460" height="60" rx="10" fill="rgba(245,158,11,0.05)" stroke="rgba(245,158,11,0.15)" stroke-width="1" stroke-dasharray="6 4"/>
+            <svg x="48" y="308" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <text x="80" y="323" fill="#f59e0b" font-size="11" font-weight="600">GOVERNANCE &amp; COMPLIANCE</text>
+            <text x="280" y="323" fill="#64748b" font-size="10">GDPR · CCPA · Data Sovereignty · Ethics · Security</text>
+
+            <!-- Value multiplier annotations -->
+            <text x="80" y="130" text-anchor="middle" fill="#3b82f6" font-size="10" font-weight="700">1×</text>
+            <text x="220" y="130" text-anchor="middle" fill="#06b6d4" font-size="10" font-weight="700">10×</text>
+            <text x="360" y="130" text-anchor="middle" fill="#8b5cf6" font-size="10" font-weight="700">100×</text>
+            <text x="475" y="145" text-anchor="middle" fill="#10b981" font-size="10" font-weight="700">1000×</text>
+
+            <defs>
+              <linearGradient id="flow-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#3b82f6"/>
+                <stop offset="100%" stop-color="#06b6d4"/>
+              </linearGradient>
+              <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+                <polygon points="0 0, 8 3, 0 6" fill="#06b6d4"/>
+              </marker>
+            </defs>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industry Impact -->
+  <section style="background: var(--color-bg-secondary);">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">Cross-Industry Impact</div>
+        <h2>Data Transforming <span class="text-gradient">Every Sector</span></h2>
+        <p>No industry remains untouched. Data-driven organizations consistently outperform their peers.</p>
+      </div>
+
+      <div class="card-grid card-grid--3">
+        <div class="card fade-in fade-in-delay-1">
+          <div class="card-icon card-icon--blue">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Healthcare</h3>
+          <p>Clinical data, genomics, and real-world evidence power precision medicine, drug discovery, and predictive diagnostics.</p>
+          <div class="feature-tags mt-8">
+            <span class="tag">Genomics</span>
+            <span class="tag">EHR</span>
+            <span class="tag">Drug Discovery</span>
+          </div>
+        </div>
+        <div class="card fade-in fade-in-delay-2">
+          <div class="card-icon card-icon--emerald">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Financial Services</h3>
+          <p>Alternative data, real-time analytics, and ML models drive algorithmic trading, credit scoring, and fraud detection.</p>
+          <div class="feature-tags mt-8">
+            <span class="tag">Alt Data</span>
+            <span class="tag">Risk Models</span>
+            <span class="tag">RegTech</span>
+          </div>
+        </div>
+        <div class="card fade-in fade-in-delay-3">
+          <div class="card-icon card-icon--violet">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          </div>
+          <h3>Retail & E-Commerce</h3>
+          <p>Customer behavior data, supply chain analytics, and dynamic pricing algorithms optimize every link of the retail chain.</p>
+          <div class="feature-tags mt-8">
+            <span class="tag">Personalization</span>
+            <span class="tag">Supply Chain</span>
+            <span class="tag">Pricing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section>
+    <div class="container">
+      <div class="card fade-in" style="text-align:center; padding: 64px; background: radial-gradient(ellipse at center, rgba(59,130,246,0.08) 0%, var(--color-bg-card) 70%);">
+        <h2 style="margin-bottom:16px;">Ready to Dive Deeper?</h2>
+        <p style="margin: 0 auto 32px; max-width: 480px;">Explore the full ecosystem, discover market trends, and access curated resources on the data economy.</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <a href="ecosystem.html" class="btn btn-primary">
+            Map the Ecosystem
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="resources.html" class="btn btn-secondary">Browse Resources</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="36" height="36" rx="8" fill="url(#logo-grad2)"/>
+              <path d="M10 18C10 13.58 13.58 10 18 10C22.42 10 26 13.58 26 18C26 22.42 22.42 26 18 26" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="18" cy="18" r="3" fill="white"/>
+              <path d="M18 26C13.58 26 10 22.42 10 18" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+              <defs><linearGradient id="logo-grad2" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+            </svg>
+            DataEconomy<span>.cloud</span>
+          </a>
+          <p>Mapping the global data economy — infrastructure, markets, and the future of data-driven value creation.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ecosystem.html">Ecosystem</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="resources.html">Resources</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Topics</h4>
+          <ul>
+            <li><a href="ecosystem.html">Data Infrastructure</a></li>
+            <li><a href="ecosystem.html">Data Governance</a></li>
+            <li><a href="insights.html">Market Trends</a></li>
+            <li><a href="resources.html">Frameworks</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://github.com/Hunterhghs" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="glow-line"></div>
+      <div class="footer-bottom" style="margin-top:32px;">
+        <span>&copy; 2026 DataEconomy.cloud. All rights reserved.</span>
+        <span>Built with data-driven precision.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
